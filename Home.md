@@ -1,1 +1,1 @@
-## [Local Env](/Local-Env)
+## [Local Env](/wearealloy/guidelines/wiki/Local-Env)
