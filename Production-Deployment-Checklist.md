@@ -1,5 +1,3 @@
-# Production Deployment Checklist
-
 Here’s a comprehensive list of tasks that we carry out before launching a website to the client’s Production server:
 
 ### Launch Schedule
